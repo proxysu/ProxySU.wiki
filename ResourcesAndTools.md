@@ -1,10 +1,15 @@
   
 --------------------V2ray相关资源-------------------  
 [V2ray官网](https://www.v2ray.com/ "需加代理访问")---------------V2ray的官网，可以了解到更详细的V2ray说明!  
+
 [V2ray的白话文教程](https://toutyrater.github.io/ "需加代理访问")----------------V2ray的白话文教程，很棒的教程！  
+
 [新 V2Ray 白话文指南](https://guide.v2fly.org/ "需加代理访问")-----------同上，内容相差不大，出自于上一个，由社区维护！  
+
 [V2RayN(windows)](https://github.com/2dust/v2rayN "可直接访问")--------V2RayN 是一个基于 V2Ray 内核的 Windows 客户端。下载：[GitHub](https://github.com/2dust/v2rayN)  
+
 [V2RayNG(Android)](https://github.com/2dust/v2rayNG "可直接访问")-------V2RayNG 是一个基于 V2Ray 内核的 Android 应用，它可以创建基于 VMess 的 VPN 连接。下载：[Play Store](https://play.google.com/store/apps/details?id=com.v2ray.ang) | [GitHub](https://github.com/2dust/v2rayNG)  
+
 []()
 []()
 []()
