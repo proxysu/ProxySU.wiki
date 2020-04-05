@@ -14,5 +14,5 @@
 
 [Shadowrocket(IOS)](https://apps.apple.com/us/app/shadowrocket/id932747118 "需要国外区的Apple ID")-----------------Shadowrocket 是一个通用的 iOS VPN 应用，它支持众多协议，如 Shadowsocks、VMess、SSR 等。  
 
-[更多工具](https://www.v2ray.com/awesome/tools.html "需加代理访问")---------------------------神一样的工具们。(转自V2ray官网链接)
+[更多工具](https://www.v2ray.com/awesome/tools.html "需加代理访问")----------------------------神一样的工具们。(转自V2ray官网链接)
 []()
