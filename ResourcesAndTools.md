@@ -18,3 +18,6 @@
 
 [更多工具](https://www.v2ray.com/awesome/tools.html "需加代理访问")----------------------------神一样的工具们。(转自V2ray官网)
 []()
+
+----------------------翻墙教程----------------------------
+[jeannie studio](https://www.youtube.com/channel/UCEyGpRMX6pDnRKQaVVkNzBQ "需加代理访问")----------------------Youtube视频教程，各种翻墙脚本介绍。
