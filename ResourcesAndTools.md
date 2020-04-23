@@ -21,6 +21,17 @@ https://github.com/proxysu/windows/releases
 
 [更多工具](https://www.v2ray.com/awesome/tools.html "需加代理访问")----------------------------神一样的工具们。(转自V2ray官网)
 []()
+--------------------Trojan相关资源-------------------  
+[Trojan官网](https://trojan-gfw.github.io/trojan/ "需加代理访问")--------------------------Trojan的官网，可以了解到更详细的说明!  
 
+[Trojan教程](https://trojan-tutor.github.io/2019/04/10/p41.html "需加代理访问")----------------很棒的教程！  
+
+[Trojan-QT5(windows)](https://github.com/TheWanderingCoel/Trojan-Qt5/ "可直接访问")------------------是一个用QT5编写的界面 Windows 客户端。  
+下载：[GitHub](https://github.com/TheWanderingCoel/Trojan-Qt5/releases "可直接访问")  
+
+[igniter(Android)](https://github.com/trojan-gfw/igniter "可直接访问")-----------------igniter 是一个Trojan的Android 应用.  
+下载：[GitHub](https://github.com/trojan-gfw/igniter/releases "可直接访问")  
+
+[Shadowrocket(IOS)](https://apps.apple.com/us/app/shadowrocket/id932747118 "需要国外区的Apple ID")-----------------Shadowrocket 是一个通用的 iOS VPN 应用，它支持众多协议，支持Trojan。 
 ----------------------翻墙教程----------------------------  
 [jeannie studio](https://www.youtube.com/channel/UCEyGpRMX6pDnRKQaVVkNzBQ "需加代理访问")----------------------Youtube视频教程，各种翻墙脚本介绍。
