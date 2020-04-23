@@ -1,6 +1,6 @@
   如果直接在程序中打开，显示有问题，可以右键--->在新窗口中打开  
 （顺便吐槽一下WPF中的WebBrowser控件----只能使用IE内核。。再加一万句吐槽！）  
---------------------本程序下载地址-------------------  
+## --------------------本程序下载地址-------------------  
 https://github.com/proxysu/windows/releases  
 ## --------------------V2ray相关资源-------------------  
 
@@ -21,7 +21,7 @@ https://github.com/proxysu/windows/releases
 [更多工具](https://www.v2ray.com/awesome/tools.html "需加代理访问")----------------------------神一样的工具们。(转自V2ray官网)
 []()  
 
---------------------Trojan相关资源-------------------  
+## --------------------Trojan相关资源-------------------  
 [Trojan官网](https://trojan-gfw.github.io/trojan/ "需加代理访问")--------------------------Trojan的官网，可以了解到更详细的说明!  
 
 [Trojan教程](https://trojan-tutor.github.io/2019/04/10/p41.html "需加代理访问")----------------很棒的教程！  
@@ -34,5 +34,5 @@ https://github.com/proxysu/windows/releases
 
 [Shadowrocket(IOS)](https://apps.apple.com/us/app/shadowrocket/id932747118 "需要国外区的Apple ID")-----------------Shadowrocket 是一个通用的 iOS VPN 应用，它支持众多协议，支持Trojan。 
 
-----------------------翻墙教程----------------------------  
+## ----------------------翻墙教程----------------------------  
 [jeannie studio](https://www.youtube.com/channel/UCEyGpRMX6pDnRKQaVVkNzBQ "需加代理访问")----------------------Youtube视频教程，各种翻墙脚本介绍。
