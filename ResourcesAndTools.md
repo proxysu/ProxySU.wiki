@@ -1,5 +1,5 @@
   如果直接在程序中打开，显示有问题，可以右键--->在新窗口中打开  
-（顺便吐槽一下WPF中的WebBrowser控件----只能使用IE内核。。再加一万句吐槽！）  
+（顺便吐槽一下WPF中的WebBrowser控件----只能使用IE内核。）  
 ## 程序下载地址  
 https://github.com/proxysu/windows/releases  
 ## 程序使用问题反馈  
