@@ -48,9 +48,9 @@ https://github.com/proxysu/windows/releases
 * [下载](https://www.torproject.org/download/ "需加代理访问")   
 
 [自由门](http://dongtaiwang.com/loc/phome.php?v=0 "需加代理访问")-------老牌翻墙工具，有近二十年历史了，从未被真正封住过，上手极其简单，开箱即用型。  
-* [下载](https://github.com/ldrwvv219/www/blob/master/README.md#8)   
+* [下载](https://github.com/ldrwvv219/www/blob/master/README.md#8)---这是一个免翻墙下载网址，IE内核浏览显示比较丑。向下翻找，可找到下载地址。   
 
 [无界](http://www.wujieliulan.com "需加代理访问")--------同上面的自由门。  
-* [下载](https://github.com/ldrwvv219/www/blob/master/README.md#8)   
+* [下载](https://github.com/ldrwvv219/www/blob/master/README.md#8)---这是一个免翻墙下载网址，IE内核浏览显示比较丑。向下翻找，可找到下载地址。   
 
 (未完待补充，如果您知道有其他不错的翻墙软件，欢迎留言。)
