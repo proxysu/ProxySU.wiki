@@ -6,7 +6,7 @@ https://github.com/proxysu/windows/releases
 * Telegram群组 https://t.me/proxysuissues  
 * 在线提问  https://github.com/proxysu/windows/issues  
 * 邮箱反馈  proxysetuptools@gmail.com
-## --------------------V2ray相关资源-------------------  
+#### --------------------V2ray相关资源-------------------  
 
 [V2ray官网](https://www.v2ray.com/ "需加代理访问")--------------------------V2ray的官网，可以了解到更详细的V2ray说明!  
 
@@ -25,7 +25,7 @@ https://github.com/proxysu/windows/releases
 [更多工具](https://www.v2ray.com/awesome/tools.html "需加代理访问")----------------------------神一样的工具们。(转自V2ray官网)
 []()  
 
-## --------------------Trojan相关资源-------------------  
+#### --------------------Trojan相关资源-------------------  
 [Trojan官网](https://trojan-gfw.github.io/trojan/ "需加代理访问")--------------------------Trojan的官网，可以了解到更详细的说明!  
 
 [Trojan教程](https://trojan-tutor.github.io/2019/04/10/p41.html "需加代理访问")----------------很棒的教程！  
@@ -38,7 +38,16 @@ https://github.com/proxysu/windows/releases
 
 [Shadowrocket(IOS)](https://apps.apple.com/us/app/shadowrocket/id932747118 "需要国外区的Apple ID")-----------------Shadowrocket 是一个通用的 iOS VPN 应用，它支持众多协议，支持Trojan。 
 
-## ----------------------翻墙教程----------------------------  
+#### ----------------------翻墙教程----------------------------  
 [美博园](https://allinfa.com/zh-cn/ "需加代理访问")----------------介绍如何翻墙、电脑安全、网络安全等的安全翻墙技术网站，提供最新免费的翻墙资讯、教程和软件下载。  
 [编程随想的博客](https://program-think.blogspot.com/)----------一位潜水很深的技术大佬。  
-[jeannie studio](https://www.youtube.com/channel/UCEyGpRMX6pDnRKQaVVkNzBQ "需加代理访问")----------------------Youtube视频教程，各种翻墙脚本介绍。
+[jeannie studio](https://www.youtube.com/channel/UCEyGpRMX6pDnRKQaVVkNzBQ "需加代理访问")----------------------Youtube视频教程，各种翻墙脚本介绍。  
+
+#### ----------------------免费翻墙工具----------------------------  
+[Tor浏览器](https://www.torproject.org "需加代理访问")---------鼎鼎有名的匿名上网工具，翻墙只是其附加功能。 
+* [下载](https://www.torproject.org/download/ "需加代理访问") 
+[自由门](http://dongtaiwang.com/loc/phome.php?v=0 "需加代理访问")-------老牌翻墙工具，有近二十年历史了，从未被真正封住过，上手极其简单，开箱即用型。  
+* [下载](https://github.com/ldrwvv219/www/blob/master/README.md#8) 
+[无界](http://www.wujieliulan.com "需加代理访问")--------同上面的自由门。  
+* [下载](https://github.com/ldrwvv219/www/blob/master/README.md#8) 
+(未完待补充，如果您知道有其他不错的翻墙软件，欢迎留言。)
