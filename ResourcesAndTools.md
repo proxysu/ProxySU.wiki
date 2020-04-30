@@ -2,6 +2,8 @@
 （顺便吐槽一下WPF中的WebBrowser控件----只能使用IE内核。）  
 ## 程序下载地址  
 https://github.com/proxysu/windows/releases  
+* 最新版本：1.5.0
+* 最后更新日期：2020-4-30
 ## 程序使用问题反馈  
 * Telegram群组 https://t.me/proxysuissues  
 * 在线提问  https://github.com/proxysu/windows/issues  
