@@ -51,6 +51,6 @@ https://github.com/proxysu/windows/releases
 * [下载](https://github.com/jdzs1/www/blob/master/README.md)---这是一个免翻墙下载网址，IE内核浏览显示比较丑。向下翻找，可找到下载地址。   
 
 [无界](http://www.wujieliulan.com "需加代理访问")--------同上面的自由门。  
-* [下载](https://github.com/jdzs1/www/blob/master/README.md)---这是一个免翻墙下载网址，IE内核浏览显示比较丑。向下翻找，可找到下载地址。   
+* [下载](https://github.com/wm2843/www/blob/master/README.md#%E5%85%8D%E8%B4%B9%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6%E4%B8%8B%E8%BD%BD)---这是一个免翻墙下载网址，IE内核浏览显示比较丑。向下翻找，可找到下载地址。   
 
 (未完待补充，如果您知道有其他不错的翻墙软件，欢迎留言。)
