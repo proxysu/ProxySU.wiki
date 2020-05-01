@@ -40,8 +40,8 @@ https://github.com/proxysu/windows/releases
 
 [Shadowrocket(IOS)](https://apps.apple.com/us/app/shadowrocket/id932747118 "需要国外区的Apple ID")-----------------Shadowrocket 是一个通用的 iOS VPN 应用，它支持众多协议，支持Trojan。 
 
-## VPS购买教程  
-
+### VPS购买教程  
+[youtube视频教程-波仔分享](https://www.youtube.com/channel/UCoHcnzcwjsFRUi6SkKq7Gbg "需加代理访问")-----------介绍优质VPS及各种科学上网脚本。详尽易懂。  
 
 ### 翻墙教程  
 [美博园](https://allinfa.com/zh-cn/ "需加代理访问")----------------介绍如何翻墙、电脑安全、网络安全等的安全翻墙技术网站，提供最新免费的翻墙资讯、教程和软件下载。  
