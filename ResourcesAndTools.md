@@ -40,8 +40,10 @@ https://github.com/proxysu/windows/releases
 
 [Shadowrocket(IOS)](https://apps.apple.com/us/app/shadowrocket/id932747118 "需要国外区的Apple ID")-----------------Shadowrocket 是一个通用的 iOS VPN 应用，它支持众多协议，支持Trojan。 
 
-### VPS购买教程  
+### VPS教程  
 [youtube视频教程-波仔分享](https://www.youtube.com/channel/UCoHcnzcwjsFRUi6SkKq7Gbg "需加代理访问")-----------介绍优质VPS及各种科学上网脚本。详尽易懂。  
+[保姆级谷歌云申请教程](https://github.com/sxcool1024/googlecloud "可直接访问")  
+
 
 ### 翻墙教程  
 [美博园](https://allinfa.com/zh-cn/ "需加代理访问")----------------介绍如何翻墙、电脑安全、网络安全等的安全翻墙技术网站，提供最新免费的翻墙资讯、教程和软件下载。  
@@ -57,5 +59,6 @@ https://github.com/proxysu/windows/releases
 
 [无界](http://www.wujieliulan.com "需加代理访问")--------同上面的自由门。  
 * [下载](https://github.com/wm2843/www/blob/master/README.md#%E5%85%8D%E8%B4%B9%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6%E4%B8%8B%E8%BD%BD)---这是一个免翻墙下载网址，IE内核浏览显示比较丑。向下翻找，可找到下载地址。   
+[52白嫖](https://github.com/52bp/52bp.github.io)-----------------52白嫖，分享免费SSR|V2ray 免费节点机场，免费苹果ID分享Shadowrocket、Quantumult(X)、Loon   
 
 (未完待补充，如果您知道有其他不错的翻墙软件，欢迎留言。)
