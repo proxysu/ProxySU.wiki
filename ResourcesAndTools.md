@@ -11,33 +11,23 @@ https://github.com/proxysu/windows/releases
 ### V2ray相关资源 
 
 [V2ray官网](https://www.v2ray.com/ "需加代理访问")--------------------------V2ray的官网，可以了解到更详细的V2ray说明!  
-
 [V2ray的白话文教程](https://toutyrater.github.io/ "需加代理访问")----------------V2ray的白话文教程，很棒的教程！  
-
 [新 V2Ray 白话文指南](https://guide.v2fly.org/ "需加代理访问")--------------同上，内容相差不大，出自于上一个，由社区维护！  
-
 [V2RayN(windows)](https://github.com/2dust/v2rayN "可直接访问")------------------V2RayN 是一个基于 V2Ray 内核的 Windows 客户端。  
 下载：[GitHub](https://github.com/2dust/v2rayN "可直接访问")  
-
 [V2RayNG(Android)](https://github.com/2dust/v2rayNG "可直接访问")-----------------V2RayNG 是一个基于 V2Ray 内核的 Android 应用，它可以创建基于 VMess 的 VPN 连接。  
 下载：[Play Store](https://play.google.com/store/apps/details?id=com.v2ray.ang "需加代理访问") | [GitHub](https://github.com/2dust/v2rayNG "可直接访问")  
-
 [Shadowrocket(IOS)](https://apps.apple.com/us/app/shadowrocket/id932747118 "需要国外区的Apple ID")-----------------Shadowrocket 是一个通用的 iOS VPN 应用，它支持众多协议，如 Shadowsocks、VMess、SSR 等。  
-
 [更多工具](https://www.v2ray.com/awesome/tools.html "需加代理访问")----------------------------神一样的工具们。(转自V2ray官网)
 []()  
 
 ### Trojan相关资源 
 [Trojan官网](https://trojan-gfw.github.io/trojan/ "需加代理访问")--------------------------Trojan的官网，可以了解到更详细的说明!  
-
 [Trojan教程](https://trojan-tutor.github.io/2019/04/10/p41.html "需加代理访问")----------------很棒的教程！  
-
 [Trojan-QT5(windows)](https://github.com/TheWanderingCoel/Trojan-Qt5/ "可直接访问")------------------是一个用QT5编写的界面 Windows 客户端。  
 下载：[GitHub](https://github.com/TheWanderingCoel/Trojan-Qt5/releases "可直接访问")  
-
 [igniter(Android)](https://github.com/trojan-gfw/igniter "可直接访问")-----------------igniter 是一个Trojan的Android 应用.  
 下载：[GitHub](https://github.com/trojan-gfw/igniter/releases "可直接访问")  
-
 [Shadowrocket(IOS)](https://apps.apple.com/us/app/shadowrocket/id932747118 "需要国外区的Apple ID")-----------------Shadowrocket 是一个通用的 iOS VPN 应用，它支持众多协议，支持Trojan。 
 
 ### Paypal注册教程  
