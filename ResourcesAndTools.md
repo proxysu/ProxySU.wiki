@@ -40,7 +40,7 @@ https://github.com/proxysu/windows/releases
 
 [Shadowrocket(IOS)](https://apps.apple.com/us/app/shadowrocket/id932747118 "需要国外区的Apple ID")-----------------Shadowrocket 是一个通用的 iOS VPN 应用，它支持众多协议，支持Trojan。 
 
-###Paypal注册教程  
+### Paypal注册教程  
 下面是使用一张普通的银联卡，开通Paypal的教程，在购买VPS和域名时，有的服务商不支持使用支付宝，微信付款。但一般都支付Paypal支付。对匿名性要求较高的人士，不推荐使用。这个方法的方便之处在于，不需要信用卡就可以支付，更不需要国际信用卡（Visa,MasterCard等）  
 [PayPal注册教程：手把手教你注册大陆PayPal账号](https://www.vpsgo.com/how-to-register-china-paypal.html)
 
