@@ -40,6 +40,12 @@ https://github.com/proxysu/windows/releases
 [保姆级谷歌云申请教程](https://github.com/sxcool1024/googlecloud "可直接访问")----------一个保姆级的谷歌云申请教程，免费一年300美元。  
 [youtube视频教程-波仔分享](https://www.youtube.com/channel/UCoHcnzcwjsFRUi6SkKq7Gbg "需加代理访问")-----------介绍优质VPS及各种科学上网脚本。详尽易懂。  
 
+### 域名购买相关  
+[2020域名注册,域名购买终极篇](https://zhuanlan.zhihu.com/p/116916962)  
+[2020 年好用便宜的国外域名注册商推荐](2020 年好用便宜的国外域名注册商推荐)  
+[Namesilo 域名购买保姆式教程--可支付宝](https://zhuanlan.zhihu.com/p/82666679)  
+[Namecheap购买域名图文教程](https://www.idcspy.com/namecheap-domain.html)  
+
 ### 翻墙教程  
 [美博园](https://allinfa.com/zh-cn/ "需加代理访问")----------------介绍如何翻墙、电脑安全、网络安全等的安全翻墙技术网站，提供最新免费的翻墙资讯、教程和软件下载。  
 [编程随想的博客](https://program-think.blogspot.com/)----------一位潜水很深的技术大佬。  
