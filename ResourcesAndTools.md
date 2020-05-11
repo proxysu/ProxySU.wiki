@@ -42,7 +42,7 @@ https://github.com/proxysu/windows/releases
 
 ### 域名购买相关  
 [2020域名注册,域名购买终极篇](https://zhuanlan.zhihu.com/p/116916962)  
-[2020 年好用便宜的国外域名注册商推荐](2020 年好用便宜的国外域名注册商推荐)  
+[2020 年好用便宜的国外域名注册商推荐](https://www.pianyivps.com/3310.html)  
 [Namesilo 域名购买保姆式教程--可支付宝](https://zhuanlan.zhihu.com/p/82666679)  
 [Namecheap购买域名图文教程](https://www.idcspy.com/namecheap-domain.html)  
 
