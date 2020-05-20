@@ -58,7 +58,7 @@ https://github.com/proxysu/windows/releases
 [美博园](https://allinfa.com/zh-cn/ "需加代理访问")----------------介绍如何翻墙、电脑安全、网络安全等的安全翻墙技术网站，提供最新免费的翻墙资讯、教程和软件下载。  
 [编程随想的博客](https://program-think.blogspot.com/)----------一位潜水很深的技术大佬。  
 [jeannie studio](https://www.youtube.com/channel/UCEyGpRMX6pDnRKQaVVkNzBQ "需加代理访问")----------------------Youtube视频教程，各种翻墙脚本介绍。  
-[NaiveGUI，ProxySU使用教程-youtube视频教程](https://www.youtube.com/watch?v=p9MZMAvVLAA)----一个简单的使用说明，感谢视频作者制作。(youtuber：SR S)  
+[NaiveGUI，ProxySU使用教程](https://www.youtube.com/watch?v=p9MZMAvVLAA)------一个简单的使用说明，感谢视频作者制作。(youtuber：SR S)  
 [工具大师i--youtube教程](https://www.youtube.com/channel/UCEBoI_hmSUNjRU4O86Y6TJg)-----介绍各种工具，包括翻墙软件使用。  
 
 ### 免费翻墙工具  
