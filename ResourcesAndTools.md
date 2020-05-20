@@ -30,6 +30,12 @@ https://github.com/proxysu/windows/releases
 下载：[GitHub](https://github.com/trojan-gfw/igniter/releases "可直接访问")  
 [Shadowrocket(IOS)](https://apps.apple.com/us/app/shadowrocket/id932747118 "需要国外区的Apple ID")-----------------Shadowrocket 是一个通用的 iOS VPN 应用，它支持众多协议，支持Trojan。 
 
+### NaiveProxy相关资源  
+[NaiveProxy官网](https://github.com/klzgrad/naiveproxy)--------------------------NaiveProxy的官网，可以了解到更详细的说明!  
+[NaiveGUI（windows客户端）](https://github.com/ExcitedCodes/NaiveGUI/releases)-----很好用的Naive的客户端，可以分组管理Naive节点  
+[手动安装NaiveProxy教程](https://dafahao.com/naiveproxy-caddy.html)--------很详尽的NaiveProxy手动安装教程，本工具依据此教程制作
+  
+
 ### Paypal注册教程  
 下面是使用一张普通的银联卡，开通Paypal的教程，在购买VPS和域名时，有的服务商不支持使用支付宝，微信付款。但一般都支持Paypal支付。这个方法的方便之处在于，不需要信用卡就可以支付，更不需要国际信用卡（Visa,MasterCard等），因为注册的是中国区的Paypal，对匿名性要求较高的人士，不推荐使用。  
 [PayPal注册教程：手把手教你注册大陆PayPal账号](https://www.vpsgo.com/how-to-register-china-paypal.html)
@@ -52,6 +58,7 @@ https://github.com/proxysu/windows/releases
 [编程随想的博客](https://program-think.blogspot.com/)----------一位潜水很深的技术大佬。  
 [jeannie studio](https://www.youtube.com/channel/UCEyGpRMX6pDnRKQaVVkNzBQ "需加代理访问")----------------------Youtube视频教程，各种翻墙脚本介绍。  
 [NaiveGUI，ProxySU使用教程-youtube视频教程](https://www.youtube.com/watch?v=p9MZMAvVLAA)----一个简单的使用说明，感谢视频作者制作。(youtuber：SR S)  
+[工具大师i--youtube教程](https://www.youtube.com/channel/UCEBoI_hmSUNjRU4O86Y6TJg)-----介绍各种工具，包括翻墙软件使用。  
 
 ### 免费翻墙工具  
 [Tor浏览器](https://www.torproject.org "需加代理访问")---------鼎鼎有名的匿名上网工具，翻墙只是其附加功能。 
