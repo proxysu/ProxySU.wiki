@@ -55,19 +55,19 @@ https://github.com/proxysu/windows/releases
 [Namecheap购买域名图文教程](https://www.idcspy.com/namecheap-domain.html)  
 
 ### 翻墙教程  
-[美博园](https://allinfa.com/zh-cn/ "需加代理访问")----------------介绍如何翻墙、电脑安全、网络安全等的安全翻墙技术网站，提供最新免费的翻墙资讯、教程和软件下载。  
-[编程随想的博客](https://program-think.blogspot.com/)----------一位潜水很深的技术大佬。  
+[美博园](https://allinfa.com/zh-cn/ "需加代理访问")------------------------------介绍如何翻墙、电脑安全、网络安全等的安全翻墙技术网站，提供最新免费的翻墙资讯、教程和软件下载。  
+[编程随想的博客](https://program-think.blogspot.com/)--------------------一位潜水很深的技术大佬。  
 [jeannie studio](https://www.youtube.com/channel/UCEyGpRMX6pDnRKQaVVkNzBQ "需加代理访问")----------------------Youtube视频教程，各种翻墙脚本介绍。  
 [NaiveGUI，ProxySU使用教程](https://www.youtube.com/watch?v=p9MZMAvVLAA)------一个简单的使用说明，感谢视频作者制作。(youtuber：SR S)  
-[工具大师i--youtube教程](https://www.youtube.com/channel/UCEBoI_hmSUNjRU4O86Y6TJg)-----介绍各种工具，包括翻墙软件使用。  
+[工具大师i--youtube教程](https://www.youtube.com/channel/UCEBoI_hmSUNjRU4O86Y6TJg)-----------介绍各种工具，包括翻墙软件使用。  
 
 ### 免费翻墙工具  
 [Tor浏览器](https://www.torproject.org "需加代理访问")---------鼎鼎有名的匿名上网工具，翻墙只是其附加功能。 
 ***[下载](https://www.torproject.org/download/ "需加代理访问")   
-[自由门](http://dongtaiwang.com/loc/phome.php?v=0 "需加代理访问")-------老牌翻墙工具，有近二十年历史了，从未被真正封住过，上手极其简单，开箱即用型。  
-***[下载](https://github.com/jdzs1/www/blob/master/README.md)---这是一个免翻墙下载网址，IE内核浏览显示比较丑。向下翻找，可找到下载地址。   
-[无界](http://www.wujieliulan.com "需加代理访问")--------同上面的自由门。  
-***[下载](https://github.com/wm2843/www/blob/master/README.md#%E5%85%8D%E8%B4%B9%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6%E4%B8%8B%E8%BD%BD)---这是一个免翻墙下载网址，IE内核浏览显示比较丑。向下翻找，可找到下载地址。   
+[自由门](http://dongtaiwang.com/loc/phome.php?v=0 "需加代理访问")------------老牌翻墙工具，有近二十年历史了，从未被真正封住过，上手极其简单，开箱即用型。  
+***[下载](https://github.com/jdzs1/www/blob/master/README.md)-----------这是一个免翻墙下载网址，IE内核浏览显示比较丑。向下翻找，可找到下载地址。   
+[无界](http://www.wujieliulan.com "需加代理访问")--------------同上面的自由门。  
+***[下载](https://github.com/wm2843/www/blob/master/README.md#%E5%85%8D%E8%B4%B9%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6%E4%B8%8B%E8%BD%BD)---------这是一个免翻墙下载网址，IE内核浏览显示比较丑。向下翻找，可找到下载地址。   
 [52白嫖](https://github.com/52bp/52bp.github.io)-----------------52白嫖，分享免费SSR|V2ray 免费节点机场，免费苹果ID分享Shadowrocket、Quantumult(X)、Loon   
 
 (未完待补充，如果您知道有其他不错的翻墙软件，欢迎留言。)
