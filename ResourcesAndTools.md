@@ -23,17 +23,17 @@ https://github.com/proxysu/windows/releases
 
 ### Trojan相关资源 
 [Trojan官网](https://trojan-gfw.github.io/trojan/ "需加代理访问")--------------------------Trojan的官网，可以了解到更详细的说明!  
-[Trojan教程](https://trojan-tutor.github.io/2019/04/10/p41.html "需加代理访问")----------------很棒的教程！  
-[Trojan-QT5(windows)](https://github.com/TheWanderingCoel/Trojan-Qt5/ "可直接访问")------------------是一个用QT5编写的界面 Windows 客户端。  
+[Trojan教程](https://trojan-tutor.github.io/2019/04/10/p41.html "需加代理访问")--------------------------很棒的教程！  
+[Trojan-QT5(windows)](https://github.com/TheWanderingCoel/Trojan-Qt5/ "可直接访问")---------------是一个用QT5编写的界面 Windows 客户端。  
 下载：[GitHub](https://github.com/TheWanderingCoel/Trojan-Qt5/releases "可直接访问")  
-[igniter(Android)](https://github.com/trojan-gfw/igniter "可直接访问")-----------------igniter 是一个Trojan的Android 应用.  
+[igniter(Android)](https://github.com/trojan-gfw/igniter "可直接访问")---------------------igniter 是一个Trojan的Android 应用.  
 下载：[GitHub](https://github.com/trojan-gfw/igniter/releases "可直接访问")  
 [Shadowrocket(IOS)](https://apps.apple.com/us/app/shadowrocket/id932747118 "需要国外区的Apple ID")-----------------Shadowrocket 是一个通用的 iOS VPN 应用，它支持众多协议，支持Trojan。 
 
 ### NaiveProxy相关资源  
-[NaiveProxy官网](https://github.com/klzgrad/naiveproxy)--------------------------NaiveProxy的官网，可以了解到更详细的说明!  
+[NaiveProxy官网](https://github.com/klzgrad/naiveproxy)--------------------NaiveProxy的官网，可以了解到更详细的说明!  
 [NaiveGUI（windows客户端）](https://github.com/ExcitedCodes/NaiveGUI/releases)-----很好用的Naive的客户端，可以分组管理Naive节点  
-[手动安装NaiveProxy教程](https://dafahao.com/naiveproxy-caddy.html)--------很详尽的NaiveProxy手动安装教程，本工具依据此教程制作
+[手动安装NaiveProxy教程](https://dafahao.com/naiveproxy-caddy.html)----------很详尽的NaiveProxy手动安装教程，本工具依据此教程制作
   
 
 ### Paypal注册教程  
