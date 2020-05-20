@@ -33,6 +33,7 @@ https://github.com/proxysu/windows/releases
 ### NaiveProxy相关资源  
 [NaiveProxy官网](https://github.com/klzgrad/naiveproxy)--------------------NaiveProxy的官网，可以了解到更详细的说明!  
 [NaiveGUI（windows客户端）](https://github.com/ExcitedCodes/NaiveGUI/releases)-----很好用的Naive的客户端，可以分组管理Naive节点  
+下载：[GitHub](https://github.com/ExcitedCodes/NaiveGUI/releases)    
 [手动安装NaiveProxy教程](https://dafahao.com/naiveproxy-caddy.html)----------很详尽的NaiveProxy手动安装教程，本工具依据此教程制作
   
 
