@@ -2,7 +2,7 @@
 （顺便吐槽一下WPF中的WebBrowser控件----只能使用IE内核。）  
 ## 程序下载地址  
 https://github.com/proxysu/windows/releases  
-* 最新版本：v1.6.0
+* 最新版本：v1.6.1
 * 最后更新日期：2020-5-27
 * 添加三合一代理共存方案（实验性质）
 ## 程序使用问题反馈  
