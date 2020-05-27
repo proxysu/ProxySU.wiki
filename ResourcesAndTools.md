@@ -7,6 +7,7 @@ https://github.com/proxysu/windows/releases
 * 添加三合一代理共存方案（实验性质）
 ## 程序使用问题反馈  
 * Telegram群组 https://t.me/proxysuissues  
+* Tiwtter  [ProxySU_True](https://twitter.com/proxysu_true)  
 * 在线提问  https://github.com/proxysu/windows/issues  
 * 邮箱反馈  proxysetuptools@gmail.com
 ### V2ray相关资源 
