@@ -4,7 +4,7 @@
 https://github.com/proxysu/windows/releases  
 * 最新版本：v1.6.2
 * 最后更新日期：2020-5-28
-* 修复设置ufw防火墙卡住的Bug
+* 添加单独升级Trojan服务端的功能
 ## 程序使用问题反馈  
 * Telegram群组 https://t.me/proxysuissues  
 * Tiwtter  [ProxySU_True](https://twitter.com/proxysu_true)  
