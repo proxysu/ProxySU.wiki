@@ -2,8 +2,8 @@
 （顺便吐槽一下WPF中的WebBrowser控件----只能使用IE内核。）  
 ## 程序下载地址  
 https://github.com/proxysu/windows/releases  
-* 最新版本：v1.6.1
-* 最后更新日期：2020-5-27
+* 最新版本：v1.6.2
+* 最后更新日期：2020-5-28
 * 修复设置ufw防火墙卡住的Bug
 ## 程序使用问题反馈  
 * Telegram群组 https://t.me/proxysuissues  
