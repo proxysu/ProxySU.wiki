@@ -1,5 +1,9 @@
   如果直接在程序中打开，显示有问题，可以右键--->在新窗口中打开  
 （顺便吐槽一下WPF中的WebBrowser控件----只能使用IE内核。）  
+
+# 使用V2ray的任何TLS加密的，尽快升级到最新版本4.23.2及以上。原因如下：  
+[v2ray的TLS流量可被简单特征码匹配精准识别](https://github.com/v2ray/discussion/issues/704)  
+
 ## 程序下载地址  
 https://github.com/proxysu/windows/releases  
 * 最新版本：v1.6.3
