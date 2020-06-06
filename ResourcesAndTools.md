@@ -6,9 +6,9 @@
 
 ## 程序下载地址  
 https://github.com/proxysu/windows/releases  
-* 最新版本：v1.7.0
-* 最后更新日期：2020-6-5
-* 添加Trojan-Go代理安装
+* 最新版本：v1.7.1
+* 最后更新日期：2020-6-6
+* 添加Trojan-Go的WebSocket模式
 ## 程序使用问题反馈  
 * Telegram群组 https://t.me/proxysuissues  
 * Tiwtter  [ProxySU_True](https://twitter.com/proxysu_true)  
