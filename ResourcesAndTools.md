@@ -51,6 +51,7 @@ https://github.com/proxysu/windows/releases
 [2020年最新Vultr注册及VPS购买教程](https://zhuanlan.zhihu.com/p/112198146)  
 [2020 最新搬瓦工购买教程 & 支付宝支付教程](https://www.bandwagonhost.net/716.html)  
 [保姆级谷歌云申请教程](https://github.com/sxcool1024/googlecloud "可直接访问")----------------一个保姆级的谷歌云申请教程，免费一年300美元。  
+[谷歌云开启root账户与密码登录](https://github.com/proxysu/windows/wiki/%E8%B0%B7%E6%AD%8C%E4%BA%91%E5%BC%80%E5%90%AFroot%E8%B4%A6%E6%88%B7%E4%B8%8E%E5%AF%86%E7%A0%81%E7%99%BB%E5%BD%95)--------谷歌云启用root及密码登录教程。  
 [youtube视频教程-波仔分享](https://www.youtube.com/channel/UCoHcnzcwjsFRUi6SkKq7Gbg "需加代理访问")-----------介绍优质VPS及各种科学上网脚本。详尽易懂。  
 [youtube视频教程-发布哥](https://www.youtube.com/channel/UCmBRWG348TduuVgq47Aekcg)--------------介绍各种VPS测试。  
 
