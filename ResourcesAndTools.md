@@ -23,6 +23,8 @@ https://github.com/proxysu/windows/releases
 [新 V2Ray 白话文指南](https://guide.v2fly.org/ "需加代理访问")--------------同上，内容相差不大，出自于上一个，由社区维护！  
 [V2RayN(windows)](https://github.com/2dust/v2rayN "可直接访问")------------------V2RayN 是一个基于 V2Ray 内核的 Windows 客户端。  
 下载：[GitHub](https://github.com/2dust/v2rayN "可直接访问")  
+[Trojan-QT5 (windows)](https://github.com/Trojan-Qt5/Trojan-Qt5 "可直接访问")------------一个跨平台的客户端。支持V2Ray与Trojan。  
+[Qv2ray (windows)](https://github.com/Qv2ray/Qv2ray "可直接访问")------------一个跨平台的客户端。支持V2Ray与Trojan。支持插件系统。  
 [V2RayNG(Android)](https://github.com/2dust/v2rayNG "可直接访问")-----------------V2RayNG 是一个基于 V2Ray 内核的 Android 应用，它可以创建基于 VMess 的 VPN 连接。  
 下载：[Play Store](https://play.google.com/store/apps/details?id=com.v2ray.ang "需加代理访问") | [GitHub](https://github.com/2dust/v2rayNG "可直接访问")  
 [Shadowrocket(IOS)](https://apps.apple.com/us/app/shadowrocket/id932747118 "需要国外区的Apple ID")-----------------Shadowrocket 是一个通用的 iOS VPN 应用，它支持众多协议，如 Shadowsocks、VMess、SSR 等。  
