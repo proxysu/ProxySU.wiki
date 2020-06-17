@@ -6,9 +6,11 @@
 
 ## 程序下载地址  
 https://github.com/proxysu/windows/releases  
-* 最新版本：v1.7.2
-* 最后更新日期：2020-6-11
-* mKCP添加密钥，加强搞识别能力
+* 最新版本：v1.7.3
+* 最后更新日期：2020-6-17
+* 升级V2ray官方安装脚本为最新版，https://raw.githubusercontent.com/v2fly/fhs-install-v2ray/master/install-release.sh。
+* 修复在极精简系统下，安装Trojan时，解压错误
+* 添加对Qv2ray支持。
 ## 程序使用问题反馈  
 * Telegram群组 https://t.me/proxysuissues  
 * Tiwtter  [ProxySU_True](https://twitter.com/proxysu_true)  
