@@ -14,7 +14,8 @@ https://github.com/proxysu/windows/releases
 ## 程序使用问题反馈  
 * Telegram群组 https://t.me/proxysuissues  
 * 在线提问  https://github.com/proxysu/windows/issues  
-* 邮箱反馈  proxysetuptools@gmail.com
+* 邮箱反馈  proxysetuptools@gmail.com  
+[常见问题集锦](https://github.com/proxysu/windows/wiki/CommonError)
 ### V2ray相关资源 
 
 [V2ray官网](https://www.v2ray.com/ "需加代理访问")--------------------------V2ray的官网，可以了解到更详细的V2ray说明!  
