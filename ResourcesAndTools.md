@@ -6,8 +6,8 @@
 
 ## 程序下载地址  
 https://github.com/proxysu/windows/releases  
-* 最新版本：v1.8.1
-* 最后更新日期：2020-8-17
+* 最新版本：v1.8.2
+* 最后更新日期：2020-8-18
 * 暂时去掉三合一安装。
 * V2Ray,Trojan\Trojan-Go,NaiveProxy全面适配Caddy2。并对安装过程做了优化。
 * 修复一些小Bug(#4 #6)
