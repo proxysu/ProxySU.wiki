@@ -6,15 +6,11 @@
 
 ## 程序下载地址  
 https://github.com/proxysu/windows/releases  
-* 最新版本：v1.8.5
-* 最后更新日期：2020-8-25
-* 增加vless+tcp+tls+web,修复几处Bug,代码结构优化
-* 调整Trojan的参数设置界面  
-* 为所有的代理安装过程添加详细显示
-* 暂时去掉使用代理项
-* 暂时去掉三合一安装。
-* V2Ray,Trojan\Trojan-Go,NaiveProxy全面适配Caddy2。并对安装过程做了优化。
-* 修复一些小Bug(#4 #6)
+* 最新版本：v2.0.2
+* 最后更新日期：2020-9-2
+* 添加英文界面与正体（繁体）中文界面  
+*二维码及URL适配v2rayN的mKCP Seed
+* fallback to fallbacks
 
 ## 程序使用问题反馈  
 * Telegram群组 https://t.me/proxysuissues  
