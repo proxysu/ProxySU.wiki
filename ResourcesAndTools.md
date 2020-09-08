@@ -6,12 +6,11 @@
 
 ## 程序下载地址  
 https://github.com/proxysu/windows/releases  
-* 最新版本：v2.0.3
-* 最后更新日期：2020-9-5
-* 添加新版本提醒与下载
-* 添加英文界面与正体（繁体）中文界面  
-*二维码及URL适配v2rayN的mKCP Seed
-* fallback to fallbacks
+* 最新版本：v2.1.0
+* 最后更新日期：2020-9-8
+
+* 添加SSR+TLS+Caddy方案
+* 其他一些代码小优化
 
 ## 程序使用问题反馈  
 * Telegram群组 https://t.me/proxysuissues  
