@@ -58,7 +58,7 @@ https://github.com/proxysu/windows/releases
 [Shadowrocket (ios)下载](https://apps.apple.com/us/app/shadowrocket/id932747118)  
 
 ### Shadowsocks-libev 相关资源  
-[Shadowsocks官网](https://shadowsocks.org/) 
+[Shadowsocks官网](https://shadowsocks.org/)   
 [Shadowsocks (windows)下载](https://github.com/shadowsocks/shadowsocks-windows/releases)  
 [shadowsocks（Android）下载](https://github.com/shadowsocks/shadowsocks-android/releases)  
 [Shadowrocket (ios)下载](https://apps.apple.com/us/app/shadowrocket/id932747118)  
