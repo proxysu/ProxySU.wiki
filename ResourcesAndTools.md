@@ -6,11 +6,14 @@
 
 ## 程序下载地址  
 https://github.com/proxysu/windows/releases  
-* 最新版本：v2.1.0
-* 最后更新日期：2020-9-8
+* 最新版本：v2.2.2
+* 最后更新日期：2020-9-24
 
-* 添加SSR+TLS+Caddy方案
-* 其他一些代码小优化
+* 添加SS及相关插件一键安装
+* 恢复证书登录布署
+* 恢复使用代理登录布署
+* 改善使用体验，增加安装进度显示条
+* 修复两个小问题
 
 ## 程序使用问题反馈  
 * Telegram群组 https://t.me/proxysuissues  
@@ -48,6 +51,17 @@ https://github.com/proxysu/windows/releases
 下载：[GitHub](https://github.com/ExcitedCodes/NaiveGUI/releases)    
 [手动安装NaiveProxy教程](https://dafahao.com/naiveproxy-caddy.html)----------很详尽的NaiveProxy手动安装教程，本工具依据此教程制作
   
+### SSR 相关资源  
+
+[ShadowsocksR (windows)下载](https://github.com/shadowsocksrr/shadowsocksr-csharp/releases)  
+[SSRR（Android）下载](https://github.com/shadowsocksrr/shadowsocksr-android/releases)   
+[Shadowrocket (ios)下载](https://apps.apple.com/us/app/shadowrocket/id932747118)  
+
+### Shadowsocks-libev 相关资源  
+[Shadowsocks官网](https://shadowsocks.org/) 
+[Shadowsocks (windows)下载](https://github.com/shadowsocks/shadowsocks-windows/releases)  
+[shadowsocks（Android）下载](https://github.com/shadowsocks/shadowsocks-android/releases)  
+[Shadowrocket (ios)下载](https://apps.apple.com/us/app/shadowrocket/id932747118)  
 
 ### Paypal注册教程  
 下面是使用一张普通的银联卡，开通Paypal的教程，在购买VPS和域名时，有的服务商不支持使用支付宝，微信付款。但一般都支持Paypal支付。这个方法的方便之处在于，不需要信用卡就可以支付，更不需要国际信用卡（Visa,MasterCard等），因为注册的是中国区的Paypal，对匿名性要求较高的人士，不推荐使用。  
