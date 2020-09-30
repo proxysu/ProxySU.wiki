@@ -6,17 +6,17 @@
 
 ## 程序下载地址  
 https://github.com/proxysu/windows/releases  
-* 最新版本：v2.2.2
-* 最后更新日期：2020-9-24
+* 最新版本：v2.3.0
+* 最后更新日期：2020-9-30
 
-* 添加SS及相关插件一键安装
-* 恢复证书登录布署
-* 恢复使用代理登录布署
-* 改善使用体验，增加安装进度显示条
-* 修复两个小问题
+* 添加VLESS+TCP+XTLS+Web模式
+* 添加VLESS+WebSocket+TLS+Web模式(支持CDN)
+* 添加VLESS+http2+TLS+Web模式
+* 一些代码结构的优化
 
 ## 程序使用问题反馈  
 * Telegram群组 https://t.me/proxysuissues  
+* Telegram频道 https://t.me/proxysu_channel
 * Tiwtter  [ProxySU_True](https://twitter.com/proxysu_true)  
 * 在线提问  https://github.com/proxysu/windows/issues  
 * 邮箱反馈  proxysetuptools@gmail.com  
