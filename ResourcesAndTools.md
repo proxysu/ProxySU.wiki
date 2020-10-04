@@ -6,13 +6,6 @@
 
 ## 程序下载地址  
 https://github.com/proxysu/windows/releases  
-* 最新版本：v2.3.0
-* 最后更新日期：2020-9-30
-
-* 添加VLESS+TCP+XTLS+Web模式
-* 添加VLESS+WebSocket+TLS+Web模式(支持CDN)
-* 添加VLESS+http2+TLS+Web模式
-* 一些代码结构的优化
 
 ## 程序使用问题反馈  
 * Telegram群组 https://t.me/proxysuissues  
