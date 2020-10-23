@@ -2,7 +2,7 @@
 如果直接在程序中打开，显示有问题，可以右键--->在新窗口中打开
 （顺便吐槽一下WPF中的WebBrowser控件----只能使用IE内核。)    
 ## 免费代理节点  
-[菜菜的补给箱](https://caicai.moose.tk/)---这是一位推特上的技术大佬做的，推特名为[七舅姥爷](https://twitter.com/starts_sh)  
+[菜菜的补给箱](https://caicai.moose.tk/)---这是一位推特上的技术大佬做的，推特名为[七舅姥爷](https://twitter.com/starts_sh)。这位大佬经常发一些免费节点和翻墙软件使用教程，关注不吃亏。    
  
 ## 免翻墙网址资源  
 
