@@ -18,6 +18,7 @@
 [新唐人电视直播中国频道](https://is.gd/pjOh6z)  
 [Reddit](https://is.gd/wzfXrB)  
 [Blogger](https://is.gd/YiAiX7)  
+[禁网聚合](https://github.com/gfw-breaker/banned-news3/blob/master/README.md)
 
 以上都是被墙封锁的网站，如果网友您知道其他被封锁的精彩网站，请告知。
 未完待续。。。。。。
