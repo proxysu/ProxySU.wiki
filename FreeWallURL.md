@@ -1,4 +1,7 @@
 ## 这里是从网上收集的一些免墙网址资源(如有侵权，请联系删除！)  
+如果直接在程序中打开，显示有问题，可以右键--->在新窗口中打开
+（顺便吐槽一下WPF中的WebBrowser控件----只能使用IE内核。）  
+# 
 [谷歌搜索](https://is.gd/nsGVLI)  
 [维基百科](https://is.gd/GlgPNQ)  
 [FaceBook](https://is.gd/dD2Ttc)  
