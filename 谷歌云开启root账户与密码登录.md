@@ -11,11 +11,11 @@
 
 `sudo sed -i 's/PermitEmptyPasswords /#PermitEmptyPasswords /g' /etc/ssh/sshd_config`
 
-`sudo echo "PermitRootLogin yes" >> /etc/ssh/sshd_config`
+`echo "PermitRootLogin yes" | sudo tee -a /etc/ssh/sshd_config`
 
-`sudo echo "PasswordAuthentication yes" >> /etc/ssh/sshd_config`
+`echo "PasswordAuthentication yes" | sudo tee -a /etc/ssh/sshd_config`
 
-`sudo "PermitEmptyPasswords no" >> /etc/ssh/sshd_config`
+`echo "PermitEmptyPasswords no" | sudo tee -a /etc/ssh/sshd_config`
 
 `sudo systemctl restart sshd`
 
