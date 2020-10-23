@@ -16,9 +16,12 @@
 [自由亚洲电台](https://is.gd/dn1OZ8)  
 [新唐人电视台](https://is.gd/IzajdQ)  
 [新唐人电视直播中国频道](https://is.gd/pjOh6z)  
+[美国之音](https://is.gd/jtymmc)  
+[加拿大国际广播](https://is.gd/TEv0St)  
 [Reddit](https://is.gd/wzfXrB)  
 [Blogger](https://is.gd/YiAiX7)  
-[禁网聚合](https://github.com/gfw-breaker/banned-news3/blob/master/README.md)
+[禁网聚合](https://github.com/gfw-breaker/banned-news3/blob/master/README.md)  
+
 
 以上都是被墙封锁的网站，如果网友您知道其他被封锁的精彩网站，请告知。
 未完待续。。。。。。
