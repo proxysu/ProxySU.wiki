@@ -3,7 +3,7 @@
 ![](https://github.com/proxysu/Resources/raw/master/image/googlevpsroot1.png)  
 如下图所示，选择红线标示的项，中文界面，选择对应位置。  
 ![](https://github.com/proxysu/Resources/raw/master/image/googlevpsroot2.png)  
-在打开的网页版ssh登录界面，依次输入以下命令：  
+在打开的网页版ssh登录界面，依次输入以下命令(复制以下命令，然后Ctrl+v 粘贴)：  
 
 `sudo sed -i 's/PermitRootLogin /#PermitRootLogin /g' /etc/ssh/sshd_config`
 
