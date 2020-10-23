@@ -1,1 +1,20 @@
-## 这里是从网上收集的一些免墙网址资源  
+## 这里是从网上收集的一些免墙网址资源(如有侵权，请联系删除！)  
+[谷歌搜索](https://is.gd/nsGVLI)  
+[维基百科](https://is.gd/GlgPNQ)  
+[FaceBook](https://is.gd/dD2Ttc)  
+[推特](https://is.gd/HRlkgA)  
+[无界浏览](https://is.gd/VHuAlt)  
+[苹果日报](https://is.gd/ZsarXq)  
+[大纪元时报](https://is.gd/tv5AB7)  
+[BBC中文网](https://is.gd/r0MMZC)  
+[动态网](https://is.gd/YawHa0)  
+[华尔街日报中文版](https://is.gd/U2shWV)  
+[路透社中文版](https://is.gd/tuvkz0)  
+[自由亚洲电台](https://is.gd/dn1OZ8)  
+[新唐人电视台](https://is.gd/IzajdQ)  
+[新唐人电视直播中国频道](https://is.gd/pjOh6z)  
+[Reddit](https://is.gd/wzfXrB)  
+[Blogger](https://is.gd/YiAiX7)  
+
+以上都是被墙封锁的网站，如果网友您知道其他被封锁的精彩网站，请告知。
+未完待续。。。。。。
