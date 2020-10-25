@@ -4,6 +4,10 @@
 ## 免费代理节点  
 [菜菜的补给箱](https://caicai.moose.tk/)---这是一位推特上的技术大佬做的，推特名为[七舅姥爷](https://twitter.com/starts_sh)。这位大佬经常发一些免费节点和翻墙软件使用教程，关注不吃亏。    
  
+[自由上网方法](https://github.com/Alvin9999/new-pac/wiki)------一键翻墙浏览器，一位热衷翻墙的公益人士提供的。永久免费。免安装，无需设置，解压后使用。稳定、流畅、高速、不限流量，长期更新。  
+
+[SS/SSR免费账号/节点](https://github.com/Alvin9999/new-pac/wiki/ss%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)------长期更新
+
 ## 免翻墙网址资源  
 
 [谷歌搜索](https://is.gd/nsGVLI)  
