@@ -1,15 +1,7 @@
 # 这里是从网上收集的一些资源(如有侵权，请联系删除!)
 如果直接在程序中打开，显示有问题，可以右键--->在新窗口中打开
 （顺便吐槽一下WPF中的WebBrowser控件----只能使用IE内核。)    
-## 免费代理节点  
-[菜菜的补给箱](https://caicai.moose.tk/)---这是一位推特上的技术大佬做的，推特名为[七舅姥爷](https://twitter.com/starts_sh)。这位大佬经常发一些免费节点和翻墙软件使用教程，关注不吃亏。    
- 
-[自由上网方法](https://github.com/Alvin9999/new-pac/wiki)------一键翻墙浏览器，一位热衷翻墙的公益人士提供的。永久免费。免安装，无需设置，解压后使用。稳定、流畅、高速、不限流量，长期更新。  
-
-[SS/SSR免费账号/节点](https://github.com/Alvin9999/new-pac/wiki/ss%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)------长期更新  
-
-[v2ray免费账号](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)------长期更新
-
+以下免费资源，仅供浏览网站使用，不要输入个人隐私资料或密码等信息。
 ## 免翻墙网址资源  
 
 [谷歌搜索](https://is.gd/nsGVLI)  
@@ -33,5 +25,15 @@
 [禁网聚合](https://github.com/gfw-breaker/banned-news3/blob/master/README.md)  
 
 
-以上都是被墙封锁的网站，如果网友您知道其他被封锁的精彩网站，请告知。
-未完待续。。。。。。
+以上都是被墙封锁的网站，如果网友您知道其他被封锁的精彩网站，请告知。未完待续。。。。。。  
+
+## 免费代理节点  
+[菜菜的补给箱](https://caicai.moose.tk/)---这是一位推特上的技术大佬做的，推特名为[七舅姥爷](https://twitter.com/starts_sh)。这位大佬经常发一些免费节点和翻墙软件使用教程，关注不吃亏。    
+ 
+[自由上网方法](https://github.com/Alvin9999/new-pac/wiki)------一键翻墙浏览器，一位热衷翻墙的公益人士提供的。永久免费。免安装，无需设置，解压后使用。稳定、流畅、高速、不限流量，长期更新。  
+
+[SS/SSR免费账号/节点](https://github.com/Alvin9999/new-pac/wiki/ss%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)------长期更新  
+
+[v2ray免费账号](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)------长期更新  
+
+[免费翻墙网](https://freefq.com/)  
