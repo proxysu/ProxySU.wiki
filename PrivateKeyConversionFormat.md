@@ -7,6 +7,7 @@ ProxySU调用[SSH.NET](https://github.com/sshnet/SSH.NET)库登录远程主机�
 * ED25519 in OpenSSH key format  
 见官方说明：  
 https://github.com/sshnet/SSH.NET#public-key-authentication  
+
 如果当前拥有的密钥格式不是以上几种，可以下载[puttygen](https://www.puttygen.com/)工具，将其转换成上面的格式。  
 下面是如何使用[puttygen](https://www.puttygen.com/)工具的简单说明。  
 先在这个页页下载：https://www.puttygen.com/download-putty  
