@@ -21,7 +21,6 @@ https://github.com/proxysu/windows/releases
 [新 V2Ray 白话文指南](https://guide.v2fly.org/ "需加代理访问")--------------同上，内容相差不大，出自于上一个，由社区维护！  
 [V2RayN(windows)](https://github.com/2dust/v2rayN "可直接访问")------------------V2RayN 是一个基于 V2Ray 内核的 Windows 客户端。  
 下载：[GitHub](https://github.com/2dust/v2rayN "可直接访问")  
-[Trojan-QT5 (windows)](https://github.com/Trojan-Qt5/Trojan-Qt5 "可直接访问")------------一个跨平台的客户端。支持V2Ray与Trojan。  
 [Qv2ray (windows)](https://github.com/Qv2ray/Qv2ray "可直接访问")------------一个跨平台的客户端。支持V2Ray与Trojan。支持插件系统。  
 [V2RayNG(Android)](https://github.com/2dust/v2rayNG "可直接访问")-----------------V2RayNG 是一个基于 V2Ray 内核的 Android 应用，它可以创建基于 VMess 的 VPN 连接。  
 下载：[Play Store](https://play.google.com/store/apps/details?id=com.v2ray.ang "需加代理访问") | [GitHub](https://github.com/2dust/v2rayNG "可直接访问")  
@@ -32,8 +31,7 @@ https://github.com/proxysu/windows/releases
 ### Trojan相关资源 
 [Trojan官网](https://trojan-gfw.github.io/trojan/ "需加代理访问")--------------------------Trojan的官网，可以了解到更详细的说明!  
 [Trojan教程](https://trojan-tutor.github.io/2019/04/10/p41.html "需加代理访问")--------------------------很棒的教程！  
-[Trojan-QT5(windows)](https://github.com/TheWanderingCoel/Trojan-Qt5/ "可直接访问")---------------是一个用QT5编写的界面 Windows 客户端。  
-下载：[GitHub](https://github.com/TheWanderingCoel/Trojan-Qt5/releases "可直接访问")  
+[Qv2ray (windows)](https://github.com/Qv2ray/Qv2ray "可直接访问")------------一个跨平台的客户端。支持V2Ray与Trojan。支持插件系统。 
 [igniter(Android)](https://github.com/trojan-gfw/igniter "可直接访问")---------------------igniter 是一个Trojan的Android 应用.  
 下载：[GitHub](https://github.com/trojan-gfw/igniter/releases "可直接访问")  
 [Shadowrocket(IOS)](https://apps.apple.com/us/app/shadowrocket/id932747118 "需要国外区的Apple ID")-----------------Shadowrocket 是一个通用的 iOS VPN 应用，它支持众多协议，支持Trojan。 
@@ -42,6 +40,7 @@ https://github.com/proxysu/windows/releases
 [NaiveProxy官网](https://github.com/klzgrad/naiveproxy)--------------------NaiveProxy的官网，可以了解到更详细的说明!  
 [NaiveGUI（windows客户端）](https://github.com/ExcitedCodes/NaiveGUI/releases)-----很好用的Naive的客户端，可以分组管理Naive节点  
 下载：[GitHub](https://github.com/ExcitedCodes/NaiveGUI/releases)    
+[NaiveSharp(windows)](https://github.com/KevinZonda/NaiveSharp/releases)(第三方Windows图形客户端)。 
 [手动安装NaiveProxy教程](https://dafahao.com/naiveproxy-caddy.html)----------很详尽的NaiveProxy手动安装教程，本工具依据此教程制作
   
 ### SSR 相关资源  
