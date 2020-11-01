@@ -7,5 +7,5 @@
 
 4.关于闪退,目前已知的造成闪退，主要是以下两个原因：  
 ---1）运行ProxySU的windows系统是精简版或者一键ghost版，可能缺少运行组件，造成闪退。解决方法是用原版安装盘，重新装一下系统，就好了，或者用虚拟机安装一个临时用的原版系统也可以。  
----2）使用密钥登录，但是密钥不是ProxySU所兼容的格式。见此处详细说明：[关于兼容的密钥格式](https://github.com/proxysu/windows#%E5%85%B3%E4%BA%8E%E5%85%BC%E5%AE%B9%E7%9A%84%E5%AF%86%E9%92%A5%E6%A0%BC%E5%BC%8F)
+---2）使用密钥登录，但是密钥不是ProxySU所兼容的格式。见此处详细说明：[关于兼容的密钥格式及转换教程](https://github.com/proxysu/windows/wiki/PrivateKeyConversionFormat)
 
