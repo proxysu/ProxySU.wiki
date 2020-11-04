@@ -26,7 +26,9 @@ ProxySU在开发过程中，一般都是在vultr的vps中测试，测试系统�
 
 4.关于闪退,目前已知的造成闪退，主要是以下两个原因：  
 ---1）运行ProxySU的windows系统是精简版或者一键ghost版，可能缺少运行组件，造成闪退。解决方法是用原版安装盘，重新装一下系统，就好了，或者用虚拟机安装一个临时用的原版系统也可以。  
----2）使用密钥登录，但是密钥不是ProxySU所兼容的格式。见此处详细说明：[关于兼容的密钥格式及转换教程](https://github.com/proxysu/windows/wiki/PrivateKeyConversionFormat)
+---2）使用密钥登录，但是密钥不是ProxySU所兼容的格式。见此处详细说明：[关于兼容的密钥格式及转换教程](https://github.com/proxysu/windows/wiki/PrivateKeyConversionFormat)  
+
+5.实践中发现内存资源低于128M的vps主机，无法成功运行v2ray的多模式共存方案，因此建议远程主机vps的内存在256M以上。以保证可以使用更多的代理模式。
 
 
 ##### 关于兼容的密钥格式    
