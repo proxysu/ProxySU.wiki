@@ -1,19 +1,9 @@
   如果直接在程序中打开，显示有问题，可以右键--->在新窗口中打开  
 （顺便吐槽一下WPF中的WebBrowser控件----只能使用IE内核。）  
 
-### 使用V2ray的任何TLS加密的，尽快升级到最新版本4.23.2及以上。原因如下：  
-[v2ray的TLS流量可被简单特征码匹配精准识别](https://github.com/v2ray/discussion/issues/704)  
-
 ## 程序下载地址  
 https://github.com/proxysu/windows/releases  
 
-## 程序使用问题反馈  
-* Telegram群组 https://t.me/proxysuissues  
-* Telegram频道 https://t.me/proxysu_channel
-* Tiwtter  [ProxySU_True](https://twitter.com/proxysu_true)  
-* 在线提问  https://github.com/proxysu/windows/issues  
-* 邮箱反馈  proxysetuptools@gmail.com  
-[常见问题集锦](https://github.com/proxysu/windows/wiki/CommonError)
 ### V2ray相关资源 
 
 [V2ray官网](https://www.v2ray.com/ "需加代理访问")--------------------------V2ray的官网，可以了解到更详细的V2ray说明!  
