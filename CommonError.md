@@ -60,3 +60,10 @@ Let's Encrypt证书申请频率的限制
 如果提示证书申请失败，可以尝试更换域名再试（添加或换不同的二级域名，也算是新域名）  
 同一IP地址，在短时间内过于频繁的申请证书，也会被限制，此时更换域名也无法申请成功，只能等待一段时间，或者更换Ip.  
 (网友分享)
+
+## 程序使用问题反馈  
+* Telegram群组 https://t.me/proxysuissues  
+* Telegram频道 https://t.me/proxysu_channel
+* Tiwtter  [ProxySU_True](https://twitter.com/proxysu_true)  
+* 在线提问  https://github.com/proxysu/windows/issues  
+* 邮箱反馈  proxysetuptools@gmail.com  
