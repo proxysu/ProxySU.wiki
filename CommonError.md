@@ -66,4 +66,4 @@ Let's Encrypt证书申请频率的限制
 * Telegram频道 https://t.me/proxysu_channel
 * Tiwtter  [ProxySU_True](https://twitter.com/proxysu_true)  
 * 在线提问  https://github.com/proxysu/windows/issues  
-* 邮箱反馈  proxysetuptools@gmail.com  
+
