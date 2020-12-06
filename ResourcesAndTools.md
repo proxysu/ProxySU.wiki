@@ -2,7 +2,7 @@
 （顺便吐槽一下WPF中的WebBrowser控件----只能使用IE内核。）  
 
 ## 程序下载地址  
-https://github.com/proxysu/windows/releases  
+https://github.com/proxysu/ProxySU/releases  
 
 ### V2ray相关资源 
 
