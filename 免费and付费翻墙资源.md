@@ -2,7 +2,7 @@
 [Tor浏览器](https://www.torproject.org "需加代理访问")---------鼎鼎有名的匿名上网工具，翻墙只是其附加功能。  
 ***[下载](https://www.torproject.org/download/ "需加代理访问")   
 [自由门](http://dongtaiwang.com/loc/phome.php?v=0 "需加代理访问")------------老牌翻墙工具，有近二十年历史了，从未被真正封住过，上手极其简单，开箱即用型。  
-***[下载](https://codeload.github.com/freegate-release/website/zip/refs/tags/fglatest)-----------这是一个免翻墙下载网址。
+***[下载](https://codeload.github.com/freegate-release/website/zip/refs/tags/fglatest)-----------这是一个免翻墙下载网址。  
 [无界](http://www.wujieliulan.com "需加代理访问")--------------同上面的自由门。  
 ***[下载](https://github.com/wujieliulan/download/raw/master/u.zip)-----------这是一个免翻墙下载网址。   
 [赛风](https://s3.amazonaws.com/0ozb-6kaj-r0p8/zh/index.html)--------------赛风代理，此网址可以直接打开  
